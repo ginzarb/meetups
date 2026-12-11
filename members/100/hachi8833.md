@@ -8,3 +8,4 @@
 - X: [hachi8833](https://x.com/hachi8833)
 -[Railsチュートリアル](https://railstutorial.jp)
 - [Railsガイド](https://railsguides.jp)
+- [三浦半島rb](https://miurahantorb.connpass.com/)
